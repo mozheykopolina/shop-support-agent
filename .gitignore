@@ -1,0 +1,8 @@
+.env
+shop/*.db
+*.db
+traces/
+__pycache__/
+.ipynb_checkpoints/
+Материалы/
+.cursor/
